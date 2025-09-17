@@ -1,0 +1,8 @@
+body.login-page {
+  background-color: #FFFFFF !important;
+}
+
+.login-page .content-wrapper, .login-page .card {
+  background-color: #FFFFFF !important;
+  box-shadow: none !important;
+}
